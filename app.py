@@ -180,6 +180,14 @@ st.markdown('<div class="sm-step">Step 2 · Generate</div>', unsafe_allow_html=T
 go = st.button("✨ Generate practice set", type="primary", use_container_width=True,
                disabled=(n_mcq + n_flash == 0))
 
+import os as _os
+LIMIT = int(_os.getenv("MAX_GENERATIONS_PER_SESSION", "0") or 0)   # 0 = unlimited (local use)
+ss.setdefault("gen_count", 0)
+if go and LIMIT and ss.gen_count >= LIMIT:
+    st.warning(f"This public demo allows {LIMIT} generations per visit to keep API costs down. "
+               "Run StudyMate locally with your own key for unlimited use (see the README).", icon="⏳")
+    go = False
+
 if go:
     try:
         text = validate_text(ss.text)
@@ -195,6 +203,7 @@ if go:
         summary["seconds"] = round(time.time() - t0, 1)
         bar.empty()
         ss.pset, ss.summary = items, summary
+        ss.gen_count += 1
         ss.answers, ss.submitted, ss.flash_i, ss.flash_show = {}, set(), 0, False
     except DocumentError as e:
         st.warning(str(e), icon="📄")
