@@ -24,25 +24,81 @@ st.set_page_config(page_title="StudyMate", page_icon="📘", layout="wide")
 # ---------------------------------------------------------------------------
 st.markdown("""
 <style>
-:root { --accent:#2563eb; --ok:#15803d; --warn:#b45309; --bad:#b91c1c; }
-.block-container { padding-top: 2rem; max-width: 1100px; }
-.sm-hero h1 { margin-bottom: .2rem; }
-.sm-hero p { color:#64748b; margin-top:0; font-size:1.05rem; }
-.sm-step { font-size:.8rem; font-weight:700; letter-spacing:.06em; color:var(--accent);
-           text-transform:uppercase; margin-bottom:.2rem; }
-.badge { display:inline-block; padding:2px 10px; border-radius:999px; font-size:.78rem;
-         font-weight:600; margin-right:6px; }
-.badge-ok   { background:#dcfce7; color:var(--ok); }
-.badge-warn { background:#fef3c7; color:var(--warn); }
-.badge-kind { background:#e0e7ff; color:#3730a3; }
-.quote { border-left:4px solid var(--accent); background:rgba(37,99,235,.06);
-         padding:.6rem .9rem; border-radius:0 8px 8px 0; font-size:.93rem; }
-.quote-warn { border-left-color:var(--warn); background:rgba(180,83,9,.07); }
-.quote small { color:#64748b; display:block; margin-bottom:.2rem; font-weight:600; }
-.result-ok  { color:var(--ok); font-weight:700; }
-.result-bad { color:var(--bad); font-weight:700; }
-.flash { border:1px solid rgba(100,116,139,.35); border-radius:12px; padding:1.4rem;
-         min-height:140px; font-size:1.15rem; }
+:root { --accent:#818cf8; --cyan:#67e8f9; --ok:#4ade80; --warn:#fbbf24; --bad:#f87171;
+        --glass:rgba(17,20,40,.62); --line:rgba(148,163,255,.16); --muted:#94a3b8; }
+/* page background: deep night with soft aurora glows */
+[data-testid="stAppViewContainer"] {
+  background:
+    radial-gradient(900px 420px at 15% -8%, rgba(79,70,229,.30), transparent 60%),
+    radial-gradient(700px 380px at 95% 0%, rgba(14,165,233,.20), transparent 60%),
+    radial-gradient(800px 500px at 50% 115%, rgba(168,85,247,.16), transparent 60%),
+    #06070f; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stSidebar"] { background: rgba(8,10,22,.85); border-right:1px solid var(--line); }
+[data-testid="stSidebar"] h3 { font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; color:var(--cyan); }
+.block-container { padding-top: 2.2rem; max-width: 1100px; }
+
+/* hero */
+.sm-hero .eyebrow { font-size:.74rem; font-weight:700; letter-spacing:.36em; color:var(--cyan); text-transform:uppercase; }
+.sm-hero h1 { font-size:3.6rem; font-weight:800; letter-spacing:-.04em; line-height:1.05; margin:.25rem 0 .35rem;
+  background:linear-gradient(180deg,#fff 30%,#a5b4fc 100%); -webkit-background-clip:text; color:transparent;
+  filter:drop-shadow(0 0 24px rgba(99,102,241,.35)); padding:0; }
+.sm-hero p { color:#cbd5e1; margin:0 0 .6rem; font-size:1.12rem; }
+.sm-hero p b { color:#fff; }
+.sm-pills { display:flex; gap:8px; flex-wrap:wrap; margin:.4rem 0 1.4rem; }
+.sm-pills span { font-size:.72rem; font-weight:700; letter-spacing:.08em; padding:5px 12px; border-radius:999px;
+  border:1px solid rgba(103,232,249,.28); background:rgba(15,23,42,.6); color:#e2e8f0; }
+
+/* step labels */
+.sm-step { display:flex; align-items:center; gap:10px; font-size:.78rem; font-weight:800; letter-spacing:.16em;
+  color:#c7d2fe; text-transform:uppercase; margin:1.4rem 0 .5rem; }
+.sm-step::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,var(--line),transparent); }
+
+/* glass surfaces */
+[data-testid="stVerticalBlockBorderWrapper"]:has(> div > [data-testid="stVerticalBlock"]) { }
+div[data-testid="stVerticalBlockBorderWrapper"][style*="border"], .stContainer {
+  background:var(--glass); border-color:var(--line)!important; border-radius:16px!important;
+  box-shadow:0 10px 40px rgba(0,0,0,.35); backdrop-filter:blur(8px); }
+[data-testid="stFileUploaderDropzone"] { background:rgba(15,18,38,.7); border:1.5px dashed rgba(129,140,248,.45);
+  border-radius:16px; }
+[data-testid="stTextArea"] textarea { background:rgba(15,18,38,.75); border-radius:12px; }
+[data-testid="stMetric"] { background:var(--glass); border:1px solid var(--line); border-radius:16px;
+  padding:14px 18px; box-shadow:0 8px 30px rgba(0,0,0,.3); }
+[data-testid="stMetricLabel"] p { font-size:.72rem!important; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+[data-testid="stMetricValue"] { font-weight:800; background:linear-gradient(180deg,#fff,#c7d2fe);
+  -webkit-background-clip:text; color:transparent; }
+
+/* primary button: glowing gradient */
+button[kind="primary"], [data-testid="stBaseButton-primary"] {
+  background:linear-gradient(90deg,#6366f1 0%,#8b5cf6 50%,#06b6d4 100%)!important; border:0!important;
+  color:#fff!important; font-weight:700!important; letter-spacing:.02em; border-radius:12px!important;
+  min-height:3rem; box-shadow:0 8px 28px rgba(99,102,241,.45), inset 0 1px 0 rgba(255,255,255,.25);
+  transition:transform .15s, box-shadow .15s; }
+button[kind="primary"]:hover, [data-testid="stBaseButton-primary"]:hover {
+  transform:translateY(-1px); box-shadow:0 12px 36px rgba(99,102,241,.6); }
+button[kind="secondary"], [data-testid="stBaseButton-secondary"] { border-radius:10px!important;
+  border-color:var(--line)!important; background:rgba(30,35,70,.5)!important; }
+[data-baseweb="tab-list"] { gap:6px; }
+[data-baseweb="tab"] { font-weight:600; }
+
+/* badges, quotes, results */
+.badge { display:inline-block; padding:3px 11px; border-radius:999px; font-size:.74rem; font-weight:700;
+  margin-right:6px; letter-spacing:.03em; }
+.badge-ok   { background:rgba(74,222,128,.14); color:var(--ok); border:1px solid rgba(74,222,128,.3); }
+.badge-warn { background:rgba(251,191,36,.14); color:var(--warn); border:1px solid rgba(251,191,36,.3); }
+.badge-kind { background:rgba(129,140,248,.16); color:#c7d2fe; border:1px solid rgba(129,140,248,.3); }
+.quote { border-left:3px solid var(--cyan); background:linear-gradient(90deg,rgba(34,211,238,.10),rgba(34,211,238,.02));
+  padding:.7rem 1rem; border-radius:0 12px 12px 0; font-size:.95rem; color:#e2e8f0; }
+.quote-warn { border-left-color:var(--warn); background:linear-gradient(90deg,rgba(251,191,36,.12),rgba(251,191,36,.02)); }
+.quote small { color:var(--cyan); display:block; margin-bottom:.25rem; font-weight:700; letter-spacing:.04em; }
+.quote-warn small { color:var(--warn); }
+.result-ok  { color:var(--ok); font-weight:800; }
+.result-bad { color:var(--bad); font-weight:800; }
+.flash { position:relative; border-radius:18px; padding:2rem; min-height:170px; font-size:1.35rem; font-weight:600;
+  display:flex; align-items:center; justify-content:center; text-align:center;
+  background:linear-gradient(var(--glass),var(--glass)) padding-box,
+             linear-gradient(135deg,#6366f1,#8b5cf6,#06b6d4) border-box;
+  border:1.5px solid transparent; box-shadow:0 14px 50px rgba(99,102,241,.25); }
 </style>
 """, unsafe_allow_html=True)
 
@@ -71,9 +127,11 @@ def quote_box(item) -> str:
 # ---------------------------------------------------------------------------
 # Header
 # ---------------------------------------------------------------------------
-st.markdown('<div class="sm-hero"><h1>📘 StudyMate</h1>'
-            '<p>Turn your own notes into a practice quiz — every answer is linked to the '
-            'sentence in your material that proves it.</p></div>', unsafe_allow_html=True)
+st.markdown('<div class="sm-hero"><div class="eyebrow">AI study companion</div><h1>StudyMate</h1>'
+            '<p>Turn <b>your own notes</b> into a practice quiz — every answer is linked to the '
+            'sentence in your material that proves it.</p>'
+            '<div class="sm-pills"><span>CITATION-VERIFIED</span><span>PDF · TXT · MD</span>'
+            '<span>EXPORT TO ANKI</span></div></div>', unsafe_allow_html=True)
 
 settings = get_settings()
 
@@ -158,7 +216,7 @@ if items:
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Items", len(items))
     c2.metric("Citations verified", f"{n_ok}/{len(items)}")
-    c3.metric("Parts of material used", s.get("chunks", 1))
+    c3.metric("Parts read", s.get("chunks", 1))
     c4.metric("Time", f"{s.get('seconds', 0)} s")
     if s.get("failed_chunks"):
         st.warning(f"Part(s) {s['failed_chunks']} could not be processed"
