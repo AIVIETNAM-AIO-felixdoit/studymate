@@ -8,7 +8,7 @@ exact supporting sentence from your document, and StudyMate automatically checks
 really exists in what you uploaded. Items whose quote can't be found are flagged ⚠ so you know which
 ones to double-check.
 
-▶️ **Demo video:** https://youtu.be/DTKWk_H1j18
+🌐 **Live app:** https://studymate-web.streamlit.app (public demo, 5 generations per visit) · ▶️ **Demo video:** https://youtu.be/DTKWk_H1j18
 
 Built for the **Global AI Builder's Challenge** (Nov 21–28, 2026). New project, built entirely during the event.
 
