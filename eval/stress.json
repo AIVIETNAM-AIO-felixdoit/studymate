@@ -1,0 +1,47 @@
+{
+  "photosynthesis.txt": {
+    "plain_prompt": {
+      "items": 20,
+      "verified": 20,
+      "answer_supported": 18,
+      "unsupported_examples": [
+        {
+          "q": "Why do leaves look green to us?",
+          "a": "Because chlorophyll reflects green light instead of absorbing it.",
+          "quote": "This is why leaves look green to us.",
+          "verified": true
+        },
+        {
+          "q": "How many main stages does photosynthesis have?",
+          "a": "Two main stages: light-dependent reactions and the Calvin cycle.",
+          "quote": "The process has two main stages.",
+          "verified": true
+        }
+      ]
+    },
+    "studymate": {
+      "items": 20,
+      "verified": 20,
+      "answer_supported": 20,
+      "unsupported_examples": []
+    },
+    "studymate_repaired": 0,
+    "studymate_dropped": 0
+  },
+  "supply_demand.txt": {
+    "plain_prompt": {
+      "items": 20,
+      "verified": 20,
+      "answer_supported": 20,
+      "unsupported_examples": []
+    },
+    "studymate": {
+      "items": 20,
+      "verified": 20,
+      "answer_supported": 20,
+      "unsupported_examples": []
+    },
+    "studymate_repaired": 0,
+    "studymate_dropped": 0
+  }
+}

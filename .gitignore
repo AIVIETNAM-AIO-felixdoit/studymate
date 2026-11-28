@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.venv/
+
+.vscode/
+*Challenge.txt

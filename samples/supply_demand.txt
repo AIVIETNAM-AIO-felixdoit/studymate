@@ -1,0 +1,15 @@
+Economics 101 - Lecture 3: Supply, Demand and Market Equilibrium
+
+The law of demand states that, all else being equal, when the price of a good rises, the quantity demanded falls. This is shown by a downward-sloping demand curve. One reason is the substitution effect: when a good becomes more expensive, consumers switch to cheaper alternatives.
+
+The law of supply states that, all else being equal, when the price of a good rises, the quantity supplied rises. Producers are willing to make more of a good when they can sell it for more, so the supply curve slopes upward.
+
+A change in price causes a movement along a curve, while a change in any other factor shifts the whole curve. For example, if consumer incomes rise, the demand curve for a normal good shifts to the right. For an inferior good, such as instant noodles for many students, higher incomes shift demand to the left.
+
+Market equilibrium is the point where the supply curve and the demand curve intersect. At the equilibrium price, the quantity that buyers want to purchase equals the quantity that sellers want to sell. There is no pressure for the price to change.
+
+If the price is set above equilibrium, there is a surplus: sellers want to sell more than buyers want to buy. Sellers then cut prices to clear their stock. If the price is below equilibrium, there is a shortage, and buyers compete for the limited goods, pushing the price up.
+
+Governments sometimes set price controls. A price ceiling is a legal maximum price; when it is set below equilibrium, as with some rent control policies, it creates a shortage. A price floor is a legal minimum price; a minimum wage set above the equilibrium wage can create a surplus of labour, which is unemployment.
+
+Price elasticity of demand measures how strongly quantity demanded responds to a change in price. It is calculated as the percentage change in quantity demanded divided by the percentage change in price. Demand is elastic when the absolute value is greater than 1 and inelastic when it is less than 1. Goods with few substitutes, such as insulin, tend to have inelastic demand.

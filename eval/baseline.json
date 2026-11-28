@@ -1,0 +1,35 @@
+[
+  {
+    "file": "photosynthesis.txt",
+    "language": "English",
+    "items": 10,
+    "exact": 10,
+    "fuzzy": 0,
+    "not_found": 0,
+    "missing_quote": 0,
+    "seconds": 15.2,
+    "not_found_examples": []
+  },
+  {
+    "file": "supply_demand.txt",
+    "language": "English",
+    "items": 10,
+    "exact": 10,
+    "fuzzy": 0,
+    "not_found": 0,
+    "missing_quote": 0,
+    "seconds": 14.4,
+    "not_found_examples": []
+  },
+  {
+    "file": "networking_long.pdf",
+    "language": "Vietnamese",
+    "items": 18,
+    "exact": 18,
+    "fuzzy": 0,
+    "not_found": 0,
+    "missing_quote": 0,
+    "seconds": 43.5,
+    "not_found_examples": []
+  }
+]

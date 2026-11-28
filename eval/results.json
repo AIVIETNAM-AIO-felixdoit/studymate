@@ -1,0 +1,428 @@
+[
+  {
+    "id": "O1",
+    "title": "Ordinary 1 - Biology notes (TXT, 1.9k chars)",
+    "file": "photosynthesis.txt",
+    "requested": "6 MCQ + 4 cards",
+    "language": "English",
+    "repair": true,
+    "seconds": 15.9,
+    "error": null,
+    "mcq": 6,
+    "flashcards": 4,
+    "items": 10,
+    "verified": 10,
+    "grounded": 10,
+    "distinct_quotes": 10,
+    "chunks": 1,
+    "malformed_dropped": 0,
+    "repaired": 0,
+    "api_calls": 1,
+    "examples": [
+      {
+        "kind": "mcq",
+        "question": "What are the products of photosynthesis according to the overall equation?",
+        "answer": "glucose and oxygen",
+        "explanation": "The material states carbon dioxide plus water produces glucose and oxygen.",
+        "source_quote": "The overall equation is: carbon dioxide plus water, in the presence of light, produces glucose and oxygen.",
+        "options": [
+          "glucose and oxygen",
+          "carbon dioxide and water",
+          "ATP and NADPH",
+          "carbon dioxide and oxygen"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Why do leaves look green to us?",
+        "answer": "Because chlorophyll reflects green light",
+        "explanation": "Chlorophyll absorbs mostly red and blue light and reflects green light.",
+        "source_quote": "Chloroplasts contain a green pigment called chlorophyll, which absorbs mostly red and blue light and reflects green light.",
+        "options": [
+          "Because chlorophyll reflects green light",
+          "Because chlorophyll absorbs green light",
+          "Because chlorophyll splits green light",
+          "Because thylakoids store green light"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Where do the light-dependent reactions happen?",
+        "answer": "In the thylakoid membranes",
+        "explanation": "The notes place the light-dependent reactions specifically in the thylakoid membranes.",
+        "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+        "options": [
+          "In the thylakoid membranes",
+          "In the stroma",
+          "In the stomata",
+          "In the mitochondria"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      }
+    ],
+    "unverified": []
+  },
+  {
+    "id": "O2",
+    "title": "Ordinary 2 - Economics lecture (TXT, 2.5k chars)",
+    "file": "supply_demand.txt",
+    "requested": "6 MCQ + 4 cards",
+    "language": "English",
+    "repair": true,
+    "seconds": 20.4,
+    "error": null,
+    "mcq": 6,
+    "flashcards": 4,
+    "items": 10,
+    "verified": 10,
+    "grounded": 10,
+    "distinct_quotes": 10,
+    "chunks": 1,
+    "malformed_dropped": 0,
+    "repaired": 0,
+    "api_calls": 1,
+    "examples": [
+      {
+        "kind": "mcq",
+        "question": "According to the law of demand, what happens when the price of a good rises, all else being equal?",
+        "answer": "The quantity demanded falls",
+        "explanation": "The law of demand says a higher price leads to a lower quantity demanded.",
+        "source_quote": "The law of demand states that, all else being equal, when the price of a good rises, the quantity demanded falls.",
+        "options": [
+          "The quantity demanded falls",
+          "The quantity demanded rises",
+          "The quantity supplied falls",
+          "The demand curve shifts to the right"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "According to the law of supply, what happens when the price of a good rises, all else being equal?",
+        "answer": "The quantity supplied rises",
+        "explanation": "The law of supply says producers supply more when the price is higher.",
+        "source_quote": "The law of supply states that, all else being equal, when the price of a good rises, the quantity supplied rises.",
+        "options": [
+          "The quantity supplied rises",
+          "The quantity supplied falls",
+          "The quantity demanded rises",
+          "The supply curve shifts to the left"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "What is the difference between a change in price and a change in another factor?",
+        "answer": "A change in price causes a movement along a curve, while other factors shift the whole curve",
+        "explanation": "Only price causes movement along the curve; other factors shift the entire curve.",
+        "source_quote": "A change in price causes a movement along a curve, while a change in any other factor shifts the whole curve.",
+        "options": [
+          "A change in price causes a movement along a curve, while other factors shift the whole curve",
+          "A change in price shifts the whole curve, while other factors cause movement along a curve",
+          "Both cause a movement along a curve",
+          "Both shift the whole curve to the right"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      }
+    ],
+    "unverified": []
+  },
+  {
+    "id": "RP",
+    "title": "Repeat of O1 (same input, new run)",
+    "file": "photosynthesis.txt",
+    "requested": "6 MCQ + 4 cards",
+    "language": "English",
+    "repair": true,
+    "seconds": 15.9,
+    "error": null,
+    "mcq": 6,
+    "flashcards": 4,
+    "items": 10,
+    "verified": 10,
+    "grounded": 10,
+    "distinct_quotes": 10,
+    "chunks": 1,
+    "malformed_dropped": 0,
+    "repaired": 0,
+    "api_calls": 1,
+    "examples": [
+      {
+        "kind": "mcq",
+        "question": "According to the overall equation, what does photosynthesis produce from carbon dioxide and water?",
+        "answer": "glucose and oxygen",
+        "explanation": "The overall equation produces glucose and oxygen from carbon dioxide and water.",
+        "source_quote": "The overall equation is: carbon dioxide plus water, in the presence of light, produces glucose and oxygen.",
+        "options": [
+          "glucose and oxygen",
+          "carbon dioxide and water",
+          "ATP and NADPH",
+          "oxygen and RuBisCO"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Where does photosynthesis take place?",
+        "answer": "In the chloroplasts",
+        "explanation": "The material states that photosynthesis takes place in the chloroplasts.",
+        "source_quote": "Photosynthesis takes place in the chloroplasts.",
+        "options": [
+          "In the chloroplasts",
+          "In the mitochondria",
+          "In the stroma only",
+          "In the stomata"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Why do leaves look green to us?",
+        "answer": "Because chlorophyll reflects green light",
+        "explanation": "Chlorophyll absorbs red and blue light and reflects green light, so leaves look green.",
+        "source_quote": "Chloroplasts contain a green pigment called chlorophyll, which absorbs mostly red and blue light and reflects green light.",
+        "options": [
+          "Because chlorophyll reflects green light",
+          "Because chlorophyll absorbs green light",
+          "Because thylakoids reflect red light",
+          "Because RuBisCO reflects green light"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      }
+    ],
+    "unverified": []
+  },
+  {
+    "id": "D1",
+    "title": "Demanding - 5-chapter PDF (~11k chars, 2 parts), questions in Vietnamese",
+    "file": "networking_long.pdf",
+    "requested": "12 MCQ + 6 cards",
+    "language": "Vietnamese",
+    "repair": true,
+    "seconds": 81.4,
+    "error": null,
+    "mcq": 12,
+    "flashcards": 6,
+    "items": 18,
+    "verified": 18,
+    "grounded": null,
+    "distinct_quotes": 18,
+    "chunks": 2,
+    "malformed_dropped": 0,
+    "repaired": 0,
+    "api_calls": 2,
+    "examples": [
+      {
+        "kind": "mcq",
+        "question": "Theo tài liệu, mạng máy tính là gì?",
+        "answer": "Tập hợp các thiết bị được kết nối để có thể trao đổi dữ liệu.",
+        "explanation": "Tài liệu định nghĩa mạng máy tính là tập hợp thiết bị kết nối để trao đổi dữ liệu, nên đáp án đầu tiên đúng.",
+        "source_quote": "A computer network is a set of devices connected so that they can exchange data.",
+        "options": [
+          "Tập hợp các thiết bị được kết nối để có thể trao đổi dữ liệu.",
+          "Đường truyền riêng được dành sẵn với dung lượng cố định cho toàn bộ cuộc trò chuyện.",
+          "Cơ sở dữ liệu phân tán dùng để dịch tên host thành địa chỉ IP.",
+          "Giao thức đơn giản, không kết nối và không đảm bảo việc gửi."
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Theo tài liệu, mạng diện rộng (WAN) có đặc điểm nào?",
+        "answer": "Kết nối các mạng qua các thành phố hoặc quốc gia.",
+        "explanation": "Tài liệu nêu WAN kết nối các mạng qua thành phố hoặc quốc gia, khác với LAN chỉ bao phủ khu vực nhỏ.",
+        "source_quote": "A wide area network, or WAN, connects networks across cities or countries.",
+        "options": [
+          "Kết nối các mạng qua các thành phố hoặc quốc gia.",
+          "Chỉ bao phủ một khu vực nhỏ như nhà ở hoặc tầng văn phòng.",
+          "Di chuyển các bit riêng lẻ trên môi trường như cáp đồng hoặc sóng radio.",
+          "Thêm header của mình vào trước dữ liệu nhận từ tầng trên."
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Theo tài liệu, ngăn xếp giao thức Internet có bao nhiêu tầng?",
+        "answer": "5 tầng",
+        "explanation": "Tài liệu khẳng định ngăn xếp giao thức Internet có năm tầng, trong khi mô hình OSI mới có bảy tầng.",
+        "source_quote": "The Internet protocol stack has five layers.",
+        "options": [
+          "5 tầng",
+          "7 tầng",
+          "4 tầng",
+          "6 tầng"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      }
+    ],
+    "unverified": []
+  },
+  {
+    "id": "A-O1",
+    "title": "Ablation: O1 without auto-repair",
+    "file": "photosynthesis.txt",
+    "requested": "6 MCQ + 4 cards",
+    "language": "English",
+    "repair": false,
+    "seconds": 16.2,
+    "error": null,
+    "mcq": 6,
+    "flashcards": 4,
+    "items": 10,
+    "verified": 10,
+    "grounded": 10,
+    "distinct_quotes": 10,
+    "chunks": 1,
+    "malformed_dropped": 0,
+    "repaired": 0,
+    "api_calls": 1,
+    "examples": [
+      {
+        "kind": "mcq",
+        "question": "What are the products of photosynthesis according to the overall equation?",
+        "answer": "Glucose and oxygen",
+        "explanation": "The material states that carbon dioxide plus water produces glucose and oxygen.",
+        "source_quote": "The overall equation is: carbon dioxide plus water, in the presence of light, produces glucose and oxygen.",
+        "options": [
+          "Glucose and oxygen",
+          "Carbon dioxide and water",
+          "ATP and NADPH",
+          "Oxygen and water vapour"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Why do leaves look green to us?",
+        "answer": "Chlorophyll absorbs mostly red and blue light and reflects green light",
+        "explanation": "Chlorophyll absorbs red and blue light and reflects green light, so leaves appear green.",
+        "source_quote": "Chloroplasts contain a green pigment called chlorophyll, which absorbs mostly red and blue light and reflects green light.",
+        "options": [
+          "Chlorophyll absorbs mostly red and blue light and reflects green light",
+          "Chlorophyll absorbs mostly green light and reflects red and blue light",
+          "Thylakoid membranes store green light as ATP",
+          "Stomata release green pigment on hot days"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Where do the light-dependent reactions happen?",
+        "answer": "In the thylakoid membranes",
+        "explanation": "The material locates the light-dependent reactions in the thylakoid membranes.",
+        "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+        "options": [
+          "In the thylakoid membranes",
+          "In the stroma",
+          "On the underside of leaves",
+          "In the mitochondria"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      }
+    ],
+    "unverified": []
+  },
+  {
+    "id": "A-D1",
+    "title": "Ablation: D1 without auto-repair",
+    "file": "networking_long.pdf",
+    "requested": "12 MCQ + 6 cards",
+    "language": "Vietnamese",
+    "repair": false,
+    "seconds": 95.1,
+    "error": null,
+    "mcq": 12,
+    "flashcards": 6,
+    "items": 18,
+    "verified": 18,
+    "grounded": null,
+    "distinct_quotes": 18,
+    "chunks": 2,
+    "malformed_dropped": 0,
+    "repaired": 0,
+    "api_calls": 2,
+    "examples": [
+      {
+        "kind": "mcq",
+        "question": "Theo tài liệu, mạng máy tính được định nghĩa như thế nào?",
+        "answer": "Tập hợp các thiết bị được kết nối để có thể trao đổi dữ liệu",
+        "explanation": "Tài liệu định nghĩa mạng máy tính là tập hợp thiết bị kết nối để trao đổi dữ liệu, nên đáp án này đúng.",
+        "source_quote": "A computer network is a set of devices connected so that they can exchange data.",
+        "options": [
+          "Tập hợp các thiết bị được kết nối để có thể trao đổi dữ liệu",
+          "Đường truyền riêng dành sẵn với dung lượng cố định cho cả cuộc hội thoại",
+          "Cơ sở dữ liệu phân tán dịch tên máy thành địa chỉ IP",
+          "Giao thức đơn giản, không kết nối và không đảm bảo giao hàng"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Theo tài liệu, mạng điện thoại truyền thống đã sử dụng công nghệ cũ nào?",
+        "answer": "Chuyển mạch kênh (circuit switching)",
+        "explanation": "Tài liệu nêu giải pháp cũ hơn được mạng điện thoại truyền thống dùng là chuyển mạch kênh.",
+        "source_quote": "The older alternative is circuit switching, used by the traditional telephone network.",
+        "options": [
+          "Chuyển mạch gói (packet switching)",
+          "Chuyển mạch kênh (circuit switching)",
+          "Đóng gói (encapsulation)",
+          "Dịch địa chỉ mạng (NAT)"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      },
+      {
+        "kind": "mcq",
+        "question": "Theo tài liệu, ngăn xếp giao thức Internet có bao nhiêu tầng?",
+        "answer": "Năm tầng",
+        "explanation": "Tài liệu khẳng định ngăn xếp giao thức Internet có năm tầng, khác với mô hình OSI bảy tầng.",
+        "source_quote": "The Internet protocol stack has five layers.",
+        "options": [
+          "Bốn tầng",
+          "Năm tầng",
+          "Sáu tầng",
+          "Bảy tầng"
+        ],
+        "verified": true,
+        "match_score": 1.0,
+        "chunk_index": 0
+      }
+    ],
+    "unverified": []
+  }
+]

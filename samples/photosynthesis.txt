@@ -1,0 +1,15 @@
+Biology 10 - Unit 4 Notes: Photosynthesis
+
+Photosynthesis is the process by which plants, algae and some bacteria convert light energy into chemical energy stored in glucose. The overall equation is: carbon dioxide plus water, in the presence of light, produces glucose and oxygen. Oxygen is released as a by-product.
+
+Photosynthesis takes place in the chloroplasts. Chloroplasts contain a green pigment called chlorophyll, which absorbs mostly red and blue light and reflects green light. This is why leaves look green to us.
+
+The process has two main stages. The light-dependent reactions happen in the thylakoid membranes. In these reactions, light energy splits water molecules, releasing oxygen, and the energy is stored temporarily in the molecules ATP and NADPH.
+
+The second stage is the Calvin cycle, also called the light-independent reactions. It takes place in the stroma, the fluid surrounding the thylakoids. The Calvin cycle uses ATP and NADPH from the first stage to fix carbon dioxide into sugar. The enzyme that captures carbon dioxide in this cycle is called RuBisCO, which is often described as the most abundant protein on Earth.
+
+Several factors limit the rate of photosynthesis. Light intensity, carbon dioxide concentration and temperature are the three main limiting factors. If temperature rises too high, enzymes such as RuBisCO begin to lose their shape and the rate falls.
+
+Stomata are small pores on the underside of leaves. They open to let carbon dioxide in and oxygen out, but water vapour also escapes through them. On hot, dry days, plants close their stomata to save water, which also slows photosynthesis.
+
+Photosynthesis matters for almost all life on Earth. It produces the oxygen that animals breathe and forms the base of most food chains, because the glucose made by plants is eaten by herbivores, which are then eaten by carnivores.
