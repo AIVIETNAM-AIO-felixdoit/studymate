@@ -1,4 +1,4 @@
-# 📘 StudyMate
+﻿# 📘 StudyMate
 
 **Turn your own study material into a practice quiz, with every answer linked to the sentence that proves it.**
 
@@ -7,6 +7,8 @@ generates multiple-choice questions and flashcards **only from that material**. 
 exact supporting sentence from your document, and StudyMate automatically checks that the sentence
 really exists in what you uploaded. Items whose quote can't be found are flagged ⚠ so you know which
 ones to double-check.
+
+▶️ **Demo video:** https://youtu.be/DTKWk_H1j18
 
 Built for the **Global AI Builder's Challenge** (Nov 21–28, 2026). New project, built entirely during the event.
 
